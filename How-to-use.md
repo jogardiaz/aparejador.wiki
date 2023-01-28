@@ -11,6 +11,7 @@ For the colors you have the follow options
 ![](https://github.com/jogardiaz/aparejador/blob/main/documentation/colors.png)
 
 An optional steps are the guide_sizes and mirror_guides, guide_sizes will be automatically done in the future but right now you can use the function to rescale the guides, this is just a visualization thing.
+
 To use mirror_guides you have to tell the correct_side and the side that will be mirrored, just be carefull to mirror the same modules (L_hand to R_hand for example)
 
 ![](https://github.com/jogardiaz/aparejador/blob/main/documentation/optionals.png?raw=true) 
