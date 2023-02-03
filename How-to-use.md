@@ -20,3 +20,5 @@ To use mirror_guides you have to tell the correct_side and the side that will be
 Next step is to pivot correctly the guides, it doesn't matter the rotations, since next step is to generate some joints to have correct rotations, visibility usually is off since the orient joint from maya use to work fine and you can jump to generate rig, but if you aren't completly sure, you can generate the joints with visibility on and then modify their axis manually, the final rig is going to follow this rotations. 
 
 ![](https://github.com/jogardiaz/aparejador/blob/main/documentation/create%20joints.png)
+
+Finally you have to run the follow lines in order to build the rig, if you did everything right, your rig will be done after this point
