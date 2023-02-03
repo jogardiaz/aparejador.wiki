@@ -1,4 +1,4 @@
-Aparejador is a modular autorig for maya (still being developed) 
+Aparejador is a modular autorig for maya (still in progress) 
 
 By the moment you have to run the follow lines to generate the guide, you can modify the name, the amount or the color, but the type has to be one of those since they are the modules that currently exist
 NOTE: Be sure to place Foot_ball and Foot_toes guides in the same position of Leg_Ball to get proper movements
