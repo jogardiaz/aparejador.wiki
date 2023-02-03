@@ -1,4 +1,4 @@
-Welcome to the aparejador wiki!
+![](https://github.com/jogardiaz/aparejador/blob/main/documentation/build.png?raw=true)Welcome to the aparejador wiki!
 
 Aparejador is a modular autorig for maya (still being developed) 
 
@@ -22,3 +22,5 @@ Next step is to pivot correctly the guides, it doesn't matter the rotations, sin
 ![](https://github.com/jogardiaz/aparejador/blob/main/documentation/create%20joints.png)
 
 Finally you have to run the follow lines in order to build the rig, if you did everything right, your rig will be done after this point
+
+![](https://github.com/jogardiaz/aparejador/blob/main/documentation/build.png?raw=true)
