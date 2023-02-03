@@ -3,6 +3,7 @@ Welcome to the aparejador wiki!
 Aparejador is a modular autorig for maya (still being developed) 
 
 By the moment you have to run the follow lines to generate the guide, you can modify the name, the amount or the color, but the type has to be one of those since they are the modules that currently exist
+NOTE: Be sure to place Foot_ball and Foot_toes guides in the same position of Leg_Ball to get proper movements
 
 ![](https://github.com/jogardiaz/aparejador/blob/main/documentation/generate%20guides.png)
 
