@@ -2,8 +2,8 @@ Aparejador is a modular autorig for maya (still in progress)
 
 By the moment you have to run the follow lines to generate the guide, you can modify the name, the amount or the color, but the type has to be one of those since they are the modules that currently exist.
 
-guides.generate_guides(body_part='arm',  name='L_Arm',  color='blue', side='l')
-guides.generate_guides(body_part='arm',  name='R_Arm',  color='red',  side='r')
+guides.generate_guides(body_part='arm',  name='L_Arm',  color='blue', side='l')      <br />
+guides.generate_guides(body_part='arm',  name='R_Arm',  color='red',  side='r')      <br />
 
 For the colors you have the follow options.
 
