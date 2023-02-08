@@ -2,7 +2,8 @@ Aparejador is a modular autorig for maya (still in progress)
 
 By the moment you have to run the follow lines to generate the guide, you can modify the name, the amount or the color, but the type has to be one of those since they are the modules that currently exist
 
-![](https://github.com/jogardiaz/aparejador/blob/main/documentation/generate%20guides.png)
+guides.generate_guides(body_part='arm',  name='L_Arm',  color='blue', side='l')
+guides.generate_guides(body_part='arm',  name='R_Arm',  color='red',  side='r')
 
 For the colors you have the follow options
 
@@ -12,14 +13,14 @@ An optional steps are the guide_sizes and mirror_guides, guide_sizes will be aut
 
 To use mirror_guides you have to tell the correct_side and the side that will be mirrored, just be carefull to mirror the same modules (L_hand to R_hand for example)
 
-![](https://github.com/jogardiaz/aparejador/blob/main/documentation/optionals.png?raw=true) 
+guides.mirror_guides(correct_side='L_Arm', mirror_to='R_Arm')
 
 Next step is to pivot correctly the guides, it doesn't matter the rotations, since next step is to generate some joints to have correct rotations, visibility usually is off since the orient joint from maya use to work fine and you can jump to generate rig, but if you aren't completly sure, you can generate the joints with visibility on and then modify their axis manually, the final rig is going to follow this rotations. 
 NOTE: Be sure to place Foot_ball and Foot_toes guides in the same position of Leg_Ball to get proper movements.
 
-
-![](https://github.com/jogardiaz/aparejador/blob/main/documentation/create%20joints.png)
+guides.joints(vis=False)
 
 Finally you have to run the follow lines in order to build the rig, if you did everything right, your rig will be done after this point
 
-![](https://github.com/jogardiaz/aparejador/blob/main/documentation/build.png?raw=true)
+arm.rig_arm(side='l', name='L_Arm')
+arm.rig_arm(side='r', name='R_Arm')
